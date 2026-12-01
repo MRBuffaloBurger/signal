@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T04:02:02.308Z",
+  "generated_at": "2026-12-01T05:59:24.223Z",
   "market_regime": "unknown",
   "portfolio_health": "see positions for details",
   "top_actions": [
@@ -20,10 +20,10 @@
     "cost": "free tier"
   },
   "snapshot_data": {
-    "total_value_myr": 18237.42,
+    "total_value_myr": 18217.42,
     "total_cost_myr": 15557.21,
-    "total_pnl_myr": 2680.21,
-    "total_pnl_pct": 17.23,
+    "total_pnl_myr": 2660.21,
+    "total_pnl_pct": 17.1,
     "positions": [
       {
         "symbol": "GLD",
@@ -185,11 +185,11 @@
         "symbol": "SUNMED",
         "shares": 2000,
         "avgCost": 1.45,
-        "currentPrice": 2.19,
+        "currentPrice": 2.18,
         "costNative": 2900,
-        "valueNative": 4380,
-        "pnlNative": 1480,
-        "pnlPct": 51.03,
+        "valueNative": 4360,
+        "pnlNative": 1460,
+        "pnlPct": 50.34,
         "currency": "MYR",
         "dayChangePct": 0,
         "priceSource": "yahoo"
@@ -205,7 +205,7 @@
         "hit": true
       }
     ],
-    "news_count": 5,
+    "news_count": 3,
     "dynamic_ladders": {
       "MRVL": {
         "mode": "defensive",
