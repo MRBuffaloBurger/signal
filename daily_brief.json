@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:34:28.216Z",
+  "generated_at": "2026-12-04T22:41:29.211Z",
   "market_regime": "unknown",
   "portfolio_health": "see positions for details",
   "top_actions": [
@@ -7,7 +7,7 @@
       "priority": "low",
       "ticker": "N/A",
       "action": "HOLD",
-      "reason": "Gemini API unavailable (Gemini failed after all retries). Prices refreshed. No AI analysis today.",
+      "reason": "Gemini API unavailable (Unterminated string in JSON at position 229). Prices refreshed. No AI analysis today.",
       "specific_steps": null
     }
   ],
@@ -205,7 +205,7 @@
         "hit": true
       }
     ],
-    "news_count": 15,
+    "news_count": 14,
     "dynamic_ladders": {
       "MRVL": {
         "mode": "defensive",
