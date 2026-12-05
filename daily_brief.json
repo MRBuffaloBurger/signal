@@ -1,55 +1,24 @@
 {
-  "generated_at": "2026-12-05T01:57:22.562Z",
-  "market_regime": "risk-off",
-  "regime_reasoning": "Broad semiconductor selloff combined with Middle East geopolitical escalation and softening US employment data signals risk aversion.",
-  "portfolio_health": "mixed",
+  "generated_at": "2026-12-05T02:52:41.905Z",
+  "market_regime": "unknown",
+  "portfolio_health": "see positions for details",
   "top_actions": [
     {
-      "priority": "high",
-      "ticker": "XBI",
-      "action": "TRIM",
-      "reason": "Dynamic sell ladder target ($131.75 adjusted, base $155.00) is exceeded at current $164.49 (+82.26% P&L); lock in asymmetric gains per plan.",
-      "specific_steps": "Place limit sell order for 1 share of XBI at $164.40 or better on Moomoo."
-    },
-    {
-      "priority": "high",
-      "ticker": "VOO",
-      "action": "DCA",
-      "reason": "Monthly RM 500 DCA was scheduled for Dec 1 and remains non-negotiable regardless of market pullback to advance the 70% core target.",
-      "specific_steps": "Convert RM 500 to USD and place fractional buy order for VOO (~0.165 shares at $669.37)."
-    },
-    {
-      "priority": "medium",
-      "ticker": "NBIS",
-      "action": "WATCH",
-      "reason": "Mental stop trigger flagged at $170 while trading at $101.65 (cost $109.30); verify whether stop was a historical high trailing level before selling at a loss.",
-      "specific_steps": "Do not panic sell at market; audit NBIS investment thesis and determine whether operational fundamentals broke before cutting 0.5 share."
-    },
-    {
       "priority": "low",
-      "ticker": "MRVL",
+      "ticker": "N/A",
       "action": "HOLD",
-      "reason": "Post-earnings dip (-5.91%) remains comfortably above your updated mental stop of $120.00 and well below the defensive ladder trigger ($233.75).",
-      "specific_steps": "Maintain mental stop at $120.00; hold existing 4 shares."
+      "reason": "Gemini API unavailable (Unterminated string in JSON at position 1481). Prices refreshed. No AI analysis today.",
+      "specific_steps": null
     }
   ],
-  "watchlist_notes": [
-    {
-      "ticker": "NVDA",
-      "note": "Down 7.81% on broad chip weakness; position size is small (1.5 shares), monitor support but avoid averaging down until sector stabilizes."
-    },
-    {
-      "ticker": "GLW",
-      "note": "Down 40.78% from basis ($190.70 vs $112.93); thesis needs formal review, but avoid selling at bottom without a fundamental break."
-    },
-    {
-      "ticker": "IPOs",
-      "note": "RM 6,350 locked across BCG, IMPACT, IOIREIT, and YES represents ~35% of total portfolio capital; execute strict flip discipline upon listing."
-    }
-  ],
-  "written_summary": "Aggressive selling in semiconductors (NVDA -7.8%, SMH -6.1%, MRVL -5.9%) highlights the need to re-center towards your 70% VOO target. Take profit on 1 share of XBI immediately as it has cleared your dynamic sell ladder at $164.49, locking in gains from an 82% run. Execute your overdue Dec 1 VOO DCA without hesitation to take advantage of the market pullback, while leaving pending IPO capital allocations intact.",
-  "do_nothing_recommendation": false,
-  "disclaimer": "Not financial advice. Review before executing.",
+  "written_summary": "Gemini API was unavailable during this run. Price data IS current. Review positions manually using mental stops and sell ladders. Automated brief will retry next scheduled run.",
+  "do_nothing_recommendation": true,
+  "disclaimer": "Not financial advice. Automated analysis failed — prices only.",
+  "_meta": {
+    "model": "gemini-3.8-flash",
+    "prices_source": "finnhub + yahoo",
+    "cost": "free tier"
+  },
   "snapshot_data": {
     "total_value_myr": 18064.91,
     "total_cost_myr": 15557.21,
@@ -236,7 +205,7 @@
         "hit": true
       }
     ],
-    "news_count": 8,
+    "news_count": 5,
     "dynamic_ladders": {
       "MRVL": {
         "mode": "defensive",
@@ -311,10 +280,5 @@
     },
     "vix_level": null,
     "current_mode": "defensive"
-  },
-  "_meta": {
-    "model": "gemini-3.8-flash",
-    "prices_source": "finnhub + yahoo",
-    "cost": "free tier"
   }
 }
