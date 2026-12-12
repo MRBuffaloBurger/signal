@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-12T06:39:56.315Z",
+  "generated_at": "2026-12-12T07:47:02.656Z",
   "market_regime": "cautious",
-  "regime_reasoning": "Broad market shows relief bounce but semiconductor and speculative growth holdings remain heavily battered.",
+  "regime_reasoning": "Semiconductor weakness and broad defensive posture prevail despite isolated biotech and custom silicon strength.",
   "portfolio_health": "mixed",
   "top_actions": [
     {
       "priority": "high",
       "ticker": "XBI",
       "action": "TRIM",
-      "reason": "Price ($156.33) has breached both the defensive adjusted ladder ($131.75) and base target ($155.00) to lock in +73% gain.",
-      "specific_steps": "Place limit sell order for 1 share of XBI at $156.00 or market price on Moomoo."
+      "reason": "Dynamic sell ladder hit at $131.75 (base $155) with current price at $156.33, locking in over 70% profit.",
+      "specific_steps": "Place a limit sell order for 1 share of XBI at $156.30 or market on open."
     },
     {
       "priority": "medium",
       "ticker": "VOO",
       "action": "DCA",
-      "reason": "Scheduled monthly RM500 DCA for Dec 1 appears overdue or unallocated toward the 70% core target.",
-      "specific_steps": "Deposit RM 500 and execute market/limit buy for fractional VOO on Moomoo."
+      "reason": "December 1 scheduled monthly VOO DCA of RM 500 is overdue and non-negotiable under core accumulation rules.",
+      "specific_steps": "Deposit/allocate RM 500 and purchase fractional VOO shares (approx. 0.17 shares at current FX/price)."
     },
     {
       "priority": "low",
       "ticker": "NBIS",
       "action": "WATCH",
-      "reason": "Alert shows price ($84.29) deeply below $170 mental stop; avoid panic selling at a 22.8% loss until confirming whether the $170 stop was a misconfigured upside trigger or a broken thesis.",
-      "specific_steps": "Review thesis and confirm if $170 was intended as an exit ladder rather than a downside stop before liquidating."
+      "reason": "Mental stop trigger flagged anomaly ($170 stop vs $84.29 price and $109.30 cost); verify if stop was an upside target before crystallizing a loss.",
+      "specific_steps": "Review and update NBIS risk parameters in trade log; do not panic sell at a loss."
     }
   ],
   "watchlist_notes": [
     {
       "ticker": "MRVL",
-      "note": "Trading at $148.86 (+67.8%); well above the $120 capital protection stop and below defensive ladder tranches ($233.75+)."
+      "note": "Holding gains nicely at $148.86 post-earnings; maintain updated mental stop at $120 to protect principal."
     },
     {
       "ticker": "GLW",
-      "note": "Down 46.58%; holding without averaging down in individual bucket while prioritizing VOO core."
+      "note": "Down 46.58% from cost; deeply oversold with no triggered stop—continue holding absent thesis invalidation."
     },
     {
-      "ticker": "IPO Cash",
-      "note": "RM 6,350 locked across 4 IPOs; ensure immediate flip discipline on IMPACT and YES upon listing."
+      "ticker": "IPOs",
+      "note": "RM 6,350 locked across BCG, IMPACT, IOIREIT, and YES; monitor allotment dates to execute day-one flip strategies for IMPACT and YES."
     }
   ],
-  "written_summary": "XBI has cleared your adjusted defensive sell trigger ($131.75) and base target ($155.00), making a 1-share trim the primary disciplined action today. Verify and execute your delayed December RM500 VOO DCA to keep rebuilding the 70% core foundation. Ignore noise in deeply lagging individual tech names like GLW and HBM—do not add capital to losers, and do not panic-dump NBIS at a loss without verifying stop configuration.",
+  "written_summary": "Your portfolio P&L remains positive (+9.51%) primarily due to outsized gains in XBI, MRVL, and SUNMED masking severe drawdowns in GLW, SMH, and HBM. The primary execution priority today is harvesting partial gains on XBI where your defensive ladder trigger was met, and executing your delayed RM 500 VOO monthly DCA. Ignore short-term noise on deeply underwater positions where no explicit exit stops have triggered, but review the NBIS stop rule configuration to prevent false exit signals.",
   "do_nothing_recommendation": false,
   "disclaimer": "Not financial advice. Review before executing.",
   "snapshot_data": {
