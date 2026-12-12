@@ -1,48 +1,24 @@
 {
-  "generated_at": "2026-12-12T07:47:02.656Z",
-  "market_regime": "cautious",
-  "regime_reasoning": "Semiconductor weakness and broad defensive posture prevail despite isolated biotech and custom silicon strength.",
-  "portfolio_health": "mixed",
+  "generated_at": "2026-12-12T08:54:51.830Z",
+  "market_regime": "unknown",
+  "portfolio_health": "see positions for details",
   "top_actions": [
     {
-      "priority": "high",
-      "ticker": "XBI",
-      "action": "TRIM",
-      "reason": "Dynamic sell ladder hit at $131.75 (base $155) with current price at $156.33, locking in over 70% profit.",
-      "specific_steps": "Place a limit sell order for 1 share of XBI at $156.30 or market on open."
-    },
-    {
-      "priority": "medium",
-      "ticker": "VOO",
-      "action": "DCA",
-      "reason": "December 1 scheduled monthly VOO DCA of RM 500 is overdue and non-negotiable under core accumulation rules.",
-      "specific_steps": "Deposit/allocate RM 500 and purchase fractional VOO shares (approx. 0.17 shares at current FX/price)."
-    },
-    {
       "priority": "low",
-      "ticker": "NBIS",
-      "action": "WATCH",
-      "reason": "Mental stop trigger flagged anomaly ($170 stop vs $84.29 price and $109.30 cost); verify if stop was an upside target before crystallizing a loss.",
-      "specific_steps": "Review and update NBIS risk parameters in trade log; do not panic sell at a loss."
+      "ticker": "N/A",
+      "action": "HOLD",
+      "reason": "Gemini API unavailable (Unexpected token 'e', \"tech show l\"... is not valid JSON). Prices refreshed. No AI analysis today.",
+      "specific_steps": null
     }
   ],
-  "watchlist_notes": [
-    {
-      "ticker": "MRVL",
-      "note": "Holding gains nicely at $148.86 post-earnings; maintain updated mental stop at $120 to protect principal."
-    },
-    {
-      "ticker": "GLW",
-      "note": "Down 46.58% from cost; deeply oversold with no triggered stop—continue holding absent thesis invalidation."
-    },
-    {
-      "ticker": "IPOs",
-      "note": "RM 6,350 locked across BCG, IMPACT, IOIREIT, and YES; monitor allotment dates to execute day-one flip strategies for IMPACT and YES."
-    }
-  ],
-  "written_summary": "Your portfolio P&L remains positive (+9.51%) primarily due to outsized gains in XBI, MRVL, and SUNMED masking severe drawdowns in GLW, SMH, and HBM. The primary execution priority today is harvesting partial gains on XBI where your defensive ladder trigger was met, and executing your delayed RM 500 VOO monthly DCA. Ignore short-term noise on deeply underwater positions where no explicit exit stops have triggered, but review the NBIS stop rule configuration to prevent false exit signals.",
-  "do_nothing_recommendation": false,
-  "disclaimer": "Not financial advice. Review before executing.",
+  "written_summary": "Gemini API was unavailable during this run. Price data IS current. Review positions manually using mental stops and sell ladders. Automated brief will retry next scheduled run.",
+  "do_nothing_recommendation": true,
+  "disclaimer": "Not financial advice. Automated analysis failed — prices only.",
+  "_meta": {
+    "model": "gemini-3.8-flash",
+    "prices_source": "finnhub + yahoo",
+    "cost": "free tier"
+  },
   "snapshot_data": {
     "total_value_myr": 17037.35,
     "total_cost_myr": 15557.21,
@@ -304,10 +280,5 @@
     },
     "vix_level": null,
     "current_mode": "defensive"
-  },
-  "_meta": {
-    "model": "gemini-3.8-flash",
-    "prices_source": "finnhub + yahoo",
-    "cost": "free tier"
   }
 }
