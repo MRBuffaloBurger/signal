@@ -1,53 +1,29 @@
 {
-  "generated_at": "2026-12-13T09:02:12.365Z",
-  "market_regime": "cautious",
-  "regime_reasoning": "Broad semiconductor and tech weakness persists alongside defensive mode adjustments despite isolated biotech and specialized tech strength.",
-  "portfolio_health": "mixed",
+  "generated_at": "2026-12-14T09:28:02.415Z",
+  "market_regime": "unknown",
+  "portfolio_health": "see positions for details",
   "top_actions": [
     {
-      "priority": "high",
-      "ticker": "XBI",
-      "action": "TRIM",
-      "reason": "Dynamic defensive sell ladder tranche triggered with current price at $156.33 exceeding the adjusted target of $131.75 (and base $155.00).",
-      "specific_steps": "Place a limit sell order for 1 share of XBI at $156.00 or better on Moomoo to lock in gains."
-    },
-    {
-      "priority": "medium",
-      "ticker": "VOO",
-      "action": "DCA",
-      "reason": "Monthly VOO DCA scheduled for early December is non-negotiable to progress toward the 70% core allocation plan.",
-      "specific_steps": "Deposit and deploy RM 500 into VOO fractional shares via Moomoo regular savings plan/limit order."
-    },
-    {
       "priority": "low",
-      "ticker": "NBIS",
-      "action": "WATCH",
-      "reason": "Position down 22.88% at $84.29 while mental stop level ($170) is inconsistent with current market reality; avoid panic selling at a loss without thesis breakdown.",
+      "ticker": "N/A",
+      "action": "HOLD",
+      "reason": "Gemini API unavailable (Gemini failed after all retries). Prices refreshed. No AI analysis today.",
       "specific_steps": null
     }
   ],
-  "watchlist_notes": [
-    {
-      "ticker": "MRVL",
-      "note": "Mental stop stands at $120 to protect principal; holding full 4-share position into post-earnings consolidation."
-    },
-    {
-      "ticker": "GLW",
-      "note": "Heavy unrealized loss (-46.58%) warrants monitoring for fundamental thesis break, but hold per capital preservation rules."
-    },
-    {
-      "ticker": "IPOs",
-      "note": "RM 6,350 locked in pending IPOs (BCG, IMPACT, IOIREIT, YES); prepare to flip IMPACT and YES immediately upon listing day."
-    }
-  ],
-  "written_summary": "Your portfolio P&L is being supported almost entirely by strong outperformance in XBI, MRVL, and SUNMED, while core tech and semis face broad pressure. Execute the pre-planned 1-share trim on XBI as it has cleared your sell ladder threshold, locking in profits into strength. Ignore day-to-day noise on deep laggards like GLW and HBM where thesis reviews are pending, but ensure your monthly VOO DCA is maintained. Monitor impending IPO allotment notices to recycle flip capital back into the core index.",
-  "do_nothing_recommendation": false,
-  "disclaimer": "Not financial advice. Review before executing.",
+  "written_summary": "Gemini API was unavailable during this run. Price data IS current. Review positions manually using mental stops and sell ladders. Automated brief will retry next scheduled run.",
+  "do_nothing_recommendation": true,
+  "disclaimer": "Not financial advice. Automated analysis failed — prices only.",
+  "_meta": {
+    "model": "gemini-3.8-flash",
+    "prices_source": "finnhub + yahoo",
+    "cost": "free tier"
+  },
   "snapshot_data": {
-    "total_value_myr": 17037.35,
+    "total_value_myr": 17017.35,
     "total_cost_myr": 15557.21,
-    "total_pnl_myr": 1480.14,
-    "total_pnl_pct": 9.51,
+    "total_pnl_myr": 1460.14,
+    "total_pnl_pct": 9.39,
     "positions": [
       {
         "symbol": "GLD",
@@ -209,11 +185,11 @@
         "symbol": "SUNMED",
         "shares": 2000,
         "avgCost": 1.45,
-        "currentPrice": 1.85,
+        "currentPrice": 1.84,
         "costNative": 2900,
-        "valueNative": 3700,
-        "pnlNative": 800,
-        "pnlPct": 27.59,
+        "valueNative": 3680,
+        "pnlNative": 780,
+        "pnlPct": 26.9,
         "currency": "MYR",
         "dayChangePct": 0,
         "priceSource": "yahoo"
@@ -229,7 +205,7 @@
         "hit": true
       }
     ],
-    "news_count": 1,
+    "news_count": 15,
     "dynamic_ladders": {
       "MRVL": {
         "mode": "defensive",
@@ -304,10 +280,5 @@
     },
     "vix_level": null,
     "current_mode": "defensive"
-  },
-  "_meta": {
-    "model": "gemini-3.8-flash",
-    "prices_source": "finnhub + yahoo",
-    "cost": "free tier"
   }
 }
