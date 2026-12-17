@@ -1,29 +1,53 @@
 {
-  "generated_at": "2026-12-17T01:00:30.543Z",
-  "market_regime": "unknown",
-  "portfolio_health": "see positions for details",
+  "generated_at": "2026-12-17T01:44:45.457Z",
+  "market_regime": "constructive",
+  "regime_reasoning": "Strong relief bounce across semiconductor and high-beta tech names despite lingering macro trade frictions.",
+  "portfolio_health": "mixed",
   "top_actions": [
+    {
+      "priority": "high",
+      "ticker": "XBI",
+      "action": "TRIM",
+      "reason": "Preset dynamic sell ladder tranche hit: adjusted trigger ($131.75) and base target ($155.00) are both breached with price at $156.50 (+73.41% P&L).",
+      "specific_steps": "Place limit sell order for 1 share of XBI at $156.50 or better on Moomoo to de-risk per rules."
+    },
+    {
+      "priority": "medium",
+      "ticker": "VOO",
+      "action": "DCA",
+      "reason": "December monthly DCA is past due (scheduled 2026-12-01) while portfolio remains severely underweight relative to the 70% core target.",
+      "specific_steps": "Deploy scheduled RM 500 into VOO fractional shares if liquid cash is available outside locked IPO funds."
+    },
     {
       "priority": "low",
       "ticker": "N/A",
       "action": "HOLD",
-      "reason": "Gemini API unavailable (Gemini failed after all retries). Prices refreshed. No AI analysis today.",
+      "reason": "RM 6,350 in capital remains locked across 4 pending IPO applications; wait for allotment before executing planned flips on IMPACT and YES.",
       "specific_steps": null
     }
   ],
-  "written_summary": "Gemini API was unavailable during this run. Price data IS current. Review positions manually using mental stops and sell ladders. Automated brief will retry next scheduled run.",
-  "do_nothing_recommendation": true,
-  "disclaimer": "Not financial advice. Automated analysis failed — prices only.",
-  "_meta": {
-    "model": "gemini-3.8-flash",
-    "prices_source": "finnhub + yahoo",
-    "cost": "free tier"
-  },
+  "watchlist_notes": [
+    {
+      "ticker": "NBIS",
+      "note": "Mental stop shows $170 while trading at $93.40; verify whether stop parameter was an errant target or breached prior, but hold current position to avoid unverified loss-selling."
+    },
+    {
+      "ticker": "MRVL",
+      "note": "Trading at $159.15; defensive adjusted ladder starts at $210.38 and mental stop sits at $120. Hold all 4 shares."
+    },
+    {
+      "ticker": "GLW",
+      "note": "Down 44.63% despite today's 6.48% bounce; maintain hold since thesis has not explicitly broken, but avoid adding capital."
+    }
+  ],
+  "written_summary": "Today brings strong performance in beaten-down tech and biotech holdings, enabling an orderly profit trim in XBI where the sell ladder was triggered. Capital allocation remains heavily distorted by RM 6,350 locked in pending IPOs, keeping your non-negotiable VOO core far below its 70% target. Ignore day-to-day noise around political trade commentary and focus strictly on executing the XBI partial exit. Tomorrow, monitor IPO allotment updates and ensure the December VOO DCA is completed once liquidity frees up.",
+  "do_nothing_recommendation": false,
+  "disclaimer": "Not financial advice. Review before executing.",
   "snapshot_data": {
-    "total_value_myr": 17183.36,
+    "total_value_myr": 17203.36,
     "total_cost_myr": 15557.21,
-    "total_pnl_myr": 1626.15,
-    "total_pnl_pct": 10.45,
+    "total_pnl_myr": 1646.15,
+    "total_pnl_pct": 10.58,
     "positions": [
       {
         "symbol": "GLD",
@@ -185,11 +209,11 @@
         "symbol": "SUNMED",
         "shares": 2000,
         "avgCost": 1.45,
-        "currentPrice": 1.86,
+        "currentPrice": 1.87,
         "costNative": 2900,
-        "valueNative": 3720,
-        "pnlNative": 820,
-        "pnlPct": 28.28,
+        "valueNative": 3740,
+        "pnlNative": 840,
+        "pnlPct": 28.97,
         "currency": "MYR",
         "dayChangePct": 0,
         "priceSource": "yahoo"
@@ -282,5 +306,10 @@
     },
     "vix_level": null,
     "current_mode": "defensive"
+  },
+  "_meta": {
+    "model": "gemini-3.8-flash",
+    "prices_source": "finnhub + yahoo",
+    "cost": "free tier"
   }
 }
