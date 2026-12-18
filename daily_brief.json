@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:15:33.973Z",
+  "generated_at": "2026-12-18T22:58:20.664Z",
   "market_regime": "unknown",
   "portfolio_health": "see positions for details",
   "top_actions": [
@@ -7,7 +7,7 @@
       "priority": "low",
       "ticker": "N/A",
       "action": "HOLD",
-      "reason": "Gemini API unavailable (Expected double-quoted property name in JSON at position 251). Prices refreshed. No AI analysis today.",
+      "reason": "Gemini API unavailable (Expected double-quoted property name in JSON at position 224). Prices refreshed. No AI analysis today.",
       "specific_steps": null
     }
   ],
@@ -205,7 +205,7 @@
         "hit": true
       }
     ],
-    "news_count": 14,
+    "news_count": 12,
     "dynamic_ladders": {
       "MRVL": {
         "mode": "defensive",
