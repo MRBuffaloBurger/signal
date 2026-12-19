@@ -1,24 +1,41 @@
 {
-  "generated_at": "2026-12-18T22:58:20.664Z",
-  "market_regime": "unknown",
-  "portfolio_health": "see positions for details",
+  "generated_at": "2026-12-19T00:15:03.208Z",
+  "market_regime": "cautious",
+  "regime_reasoning": "Geopolitical friction in the Middle East and mixed macro signals warrant capital preservation and discipline.",
+  "portfolio_health": "mixed",
   "top_actions": [
     {
-      "priority": "low",
-      "ticker": "N/A",
-      "action": "HOLD",
-      "reason": "Gemini API unavailable (Expected double-quoted property name in JSON at position 224). Prices refreshed. No AI analysis today.",
-      "specific_steps": null
+      "priority": "high",
+      "ticker": "XBI",
+      "action": "TRIM",
+      "reason": "Dynamic sell ladder tranche triggered with current price ($158.43) exceeding both adjusted ($131.75) and base ($155.00) targets, locking in +75% gain.",
+      "specific_steps": "Place limit sell order for 1 share of XBI at or above $158.00."
+    },
+    {
+      "priority": "medium",
+      "ticker": "VOO",
+      "action": "DCA",
+      "reason": "Monthly RM 500 allocation is past scheduled date (2026-12-01) and vital to building the 70% core foundation.",
+      "specific_steps": "Deposit/allocate RM 500 to purchase fractional shares of VOO."
     }
   ],
-  "written_summary": "Gemini API was unavailable during this run. Price data IS current. Review positions manually using mental stops and sell ladders. Automated brief will retry next scheduled run.",
-  "do_nothing_recommendation": true,
-  "disclaimer": "Not financial advice. Automated analysis failed — prices only.",
-  "_meta": {
-    "model": "gemini-3.8-flash",
-    "prices_source": "finnhub + yahoo",
-    "cost": "free tier"
-  },
+  "watchlist_notes": [
+    {
+      "ticker": "NBIS",
+      "note": "Trigger alert at $170 is invalid logic against current price ($106.17); holding position at -2.86% to avoid unforced loss."
+    },
+    {
+      "ticker": "MRVL",
+      "note": "Trading at $175.20, well above the $120 capital preservation stop and below adjusted ladder trigger ($210.38); hold intact."
+    },
+    {
+      "ticker": "GLW",
+      "note": "Down 41.47%; monitor for structural thesis breakdown before considering tax-loss harvesting."
+    }
+  ],
+  "written_summary": "Your portfolio sits in positive territory (+15.62%) driven by MRVL and XBI, but structural fragmentation remains high with VOO far below the 70% target. XBI has officially cleared your sell ladder target, providing an immediate opportunity to bank profit on 1 share. Ignore the erroneous NBIS stop alert, as selling at $106.17 violates the core rule against taking premature losses. Focus next on deploying your December VOO DCA to steadily correct your asset allocation.",
+  "do_nothing_recommendation": false,
+  "disclaimer": "Not financial advice. Review before executing.",
   "snapshot_data": {
     "total_value_myr": 17987.49,
     "total_cost_myr": 15557.21,
@@ -205,7 +222,7 @@
         "hit": true
       }
     ],
-    "news_count": 12,
+    "news_count": 7,
     "dynamic_ladders": {
       "MRVL": {
         "mode": "defensive",
@@ -282,5 +299,10 @@
     },
     "vix_level": null,
     "current_mode": "defensive"
+  },
+  "_meta": {
+    "model": "gemini-3.8-flash",
+    "prices_source": "finnhub + yahoo",
+    "cost": "free tier"
   }
 }
