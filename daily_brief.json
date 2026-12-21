@@ -1,24 +1,48 @@
 {
-  "generated_at": "2026-12-21T22:44:56.164Z",
-  "market_regime": "unknown",
-  "portfolio_health": "see positions for details",
+  "generated_at": "2026-12-21T23:43:47.418Z",
+  "market_regime": "cautious",
+  "regime_reasoning": "Headline geopolitical friction and inflation headlines persist despite broader index resilience.",
+  "portfolio_health": "mixed",
   "top_actions": [
     {
+      "priority": "high",
+      "ticker": "XBI",
+      "action": "TRIM",
+      "reason": "Adjusted defensive sell ladder tranche of $131.75 (base $155) is triggered with current price at $158.12 (+75.2% P&L).",
+      "specific_steps": "Place limit sell order for 1 share of XBI at or above $158.00 on Moomoo."
+    },
+    {
+      "priority": "medium",
+      "ticker": "NBIS",
+      "action": "WATCH",
+      "reason": "Price ($99.37) is well below the $170 mental stop, but trading at a -9.09% loss where thesis breach is unconfirmed; avoid panic selling into drawdown.",
+      "specific_steps": "Do not execute market sale; re-evaluate whether commercial thesis is intact before crystallizing a loss below $109.30 cost basis."
+    },
+    {
       "priority": "low",
-      "ticker": "N/A",
-      "action": "HOLD",
-      "reason": "Gemini API unavailable (This operation was aborted). Prices refreshed. No AI analysis today.",
-      "specific_steps": null
+      "ticker": "VOO",
+      "action": "DCA",
+      "reason": "Core allocation remains far below the 70% target allocation, and December RM 500 DCA schedule should be verified.",
+      "specific_steps": "Confirm execution of monthly RM 500 recurring purchase into VOO."
     }
   ],
-  "written_summary": "Gemini API was unavailable during this run. Price data IS current. Review positions manually using mental stops and sell ladders. Automated brief will retry next scheduled run.",
-  "do_nothing_recommendation": true,
-  "disclaimer": "Not financial advice. Automated analysis failed — prices only.",
-  "_meta": {
-    "model": "gemini-3.8-flash",
-    "prices_source": "finnhub + yahoo",
-    "cost": "free tier"
-  },
+  "watchlist_notes": [
+    {
+      "ticker": "MRVL",
+      "note": "Adjusted defensive sell target stands at $210.38 (overlay reduced base from $275 due to 16% concentration); hold 4 shares at current $174.90."
+    },
+    {
+      "ticker": "GLW",
+      "note": "Deep unrealized loss (-41.93%) on 1 share; monitor for structural obsolescence vs cyclical turnaround, but hold per rule against selling at a loss without thesis failure."
+    },
+    {
+      "ticker": "IPOs",
+      "note": "RM 6,350 locked across BCG, IMPACT, IOIREIT, and YES awaiting allotment; ensure flip discipline on listing day for IMPACT and YES."
+    }
+  ],
+  "written_summary": "XBI has crossed your adjusted defensive exit trigger ($131.75) and base target ($155) at $158.12, warranting a disciplined 1-share profit harvest. Ignore daily noise in mega-cap tech and avoid panic selling NBIS at an unnecessary loss after it skipped your intended $170 profit stop. Keep your focus on locking IPO flip allocations and steadily feeding the VOO core toward your 70% mandate.",
+  "do_nothing_recommendation": false,
+  "disclaimer": "Not financial advice. Review before executing.",
   "snapshot_data": {
     "total_value_myr": 17937.82,
     "total_cost_myr": 15557.21,
@@ -205,7 +229,7 @@
         "hit": true
       }
     ],
-    "news_count": 15,
+    "news_count": 12,
     "dynamic_ladders": {
       "MRVL": {
         "mode": "defensive",
@@ -282,5 +306,10 @@
     },
     "vix_level": null,
     "current_mode": "defensive"
+  },
+  "_meta": {
+    "model": "gemini-3.8-flash",
+    "prices_source": "finnhub + yahoo",
+    "cost": "free tier"
   }
 }
