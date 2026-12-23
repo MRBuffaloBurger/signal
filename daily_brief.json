@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:54:50.266Z",
+  "generated_at": "2026-12-23T01:13:05.038Z",
   "market_regime": "unknown",
   "portfolio_health": "see positions for details",
   "top_actions": [
@@ -7,7 +7,7 @@
       "priority": "low",
       "ticker": "N/A",
       "action": "HOLD",
-      "reason": "Gemini API unavailable (Unterminated string in JSON at position 218). Prices refreshed. No AI analysis today.",
+      "reason": "Gemini API unavailable (Unterminated string in JSON at position 874). Prices refreshed. No AI analysis today.",
       "specific_steps": null
     }
   ],
