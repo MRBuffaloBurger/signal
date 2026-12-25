@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:39:45.986Z",
+  "generated_at": "2026-12-25T01:13:57.137Z",
   "market_regime": "unknown",
   "portfolio_health": "see positions for details",
   "top_actions": [
@@ -205,7 +205,7 @@
         "hit": true
       }
     ],
-    "news_count": 8,
+    "news_count": 7,
     "dynamic_ladders": {
       "MRVL": {
         "mode": "defensive",
