@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:33:12.138Z",
+  "generated_at": "2026-12-29T03:35:15.685Z",
   "market_regime": "unknown",
   "portfolio_health": "see positions for details",
   "top_actions": [
@@ -7,7 +7,7 @@
       "priority": "low",
       "ticker": "N/A",
       "action": "HOLD",
-      "reason": "Gemini API unavailable (Gemini failed after all retries). Prices refreshed. No AI analysis today.",
+      "reason": "Gemini API unavailable (Expected double-quoted property name in JSON at position 1491). Prices refreshed. No AI analysis today.",
       "specific_steps": null
     }
   ],
@@ -20,10 +20,10 @@
     "cost": "free tier"
   },
   "snapshot_data": {
-    "total_value_myr": 17901.19,
+    "total_value_myr": 17921.19,
     "total_cost_myr": 15557.21,
-    "total_pnl_myr": 2343.98,
-    "total_pnl_pct": 15.07,
+    "total_pnl_myr": 2363.98,
+    "total_pnl_pct": 15.2,
     "positions": [
       {
         "symbol": "GLD",
@@ -185,11 +185,11 @@
         "symbol": "SUNMED",
         "shares": 2000,
         "avgCost": 1.45,
-        "currentPrice": 1.98,
+        "currentPrice": 1.99,
         "costNative": 2900,
-        "valueNative": 3960,
-        "pnlNative": 1060,
-        "pnlPct": 36.55,
+        "valueNative": 3980,
+        "pnlNative": 1080,
+        "pnlPct": 37.24,
         "currency": "MYR",
         "dayChangePct": 0,
         "priceSource": "yahoo"
@@ -205,7 +205,7 @@
         "hit": true
       }
     ],
-    "news_count": 11,
+    "news_count": 12,
     "dynamic_ladders": {
       "MRVL": {
         "mode": "defensive",
