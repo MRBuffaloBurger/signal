@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:52:45.665Z",
+  "generated_at": "2026-12-30T01:50:27.432Z",
   "market_regime": "unknown",
   "portfolio_health": "see positions for details",
   "top_actions": [
@@ -7,7 +7,7 @@
       "priority": "low",
       "ticker": "N/A",
       "action": "HOLD",
-      "reason": "Gemini API unavailable (Unterminated string in JSON at position 1788). Prices refreshed. No AI analysis today.",
+      "reason": "Gemini API unavailable (Unterminated string in JSON at position 1966). Prices refreshed. No AI analysis today.",
       "specific_steps": null
     }
   ],
@@ -20,10 +20,10 @@
     "cost": "free tier"
   },
   "snapshot_data": {
-    "total_value_myr": 17689.53,
+    "total_value_myr": 17729.53,
     "total_cost_myr": 15557.21,
-    "total_pnl_myr": 2132.31,
-    "total_pnl_pct": 13.71,
+    "total_pnl_myr": 2172.31,
+    "total_pnl_pct": 13.96,
     "positions": [
       {
         "symbol": "GLD",
@@ -185,11 +185,11 @@
         "symbol": "SUNMED",
         "shares": 2000,
         "avgCost": 1.45,
-        "currentPrice": 1.94,
+        "currentPrice": 1.96,
         "costNative": 2900,
-        "valueNative": 3880,
-        "pnlNative": 980,
-        "pnlPct": 33.79,
+        "valueNative": 3920,
+        "pnlNative": 1020,
+        "pnlPct": 35.17,
         "currency": "MYR",
         "dayChangePct": 0,
         "priceSource": "yahoo"
