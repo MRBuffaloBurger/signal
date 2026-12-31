@@ -1,208 +1,184 @@
 {
-  "generated_at": "2026-12-31T20:37:50.157Z",
-  "market_regime": "cautious",
-  "regime_reasoning": "Geopolitical escalation in the Middle East and new tariff pressures are driving oil surges and equity market headwinds into year-end.",
-  "portfolio_health": "mixed",
+  "generated_at": "2026-12-31T21:29:17.458Z",
+  "market_regime": "unknown",
+  "portfolio_health": "see positions for details",
   "top_actions": [
     {
-      "priority": "high",
-      "ticker": "XBI",
-      "action": "TRIM",
-      "reason": "Dynamic defensive sell ladder triggered at $131.75 (0.85x defensive overlay vs. $155 base); current price is $151.95 with +68.37% profit.",
-      "specific_steps": "Place limit sell order for 1 share of XBI at $151.95 or market to bank profit toward the VOO core migration."
-    },
-    {
-      "priority": "medium",
-      "ticker": "NBIS",
-      "action": "WATCH",
-      "reason": "Price ($86.36) sits far below the recorded $170 mental stop, indicating a severely lagged trailing stop; do not panic-sell at a -21% loss without verifying thesis failure.",
-      "specific_steps": "Re-evaluate fundamental thesis and determine whether the original stop was blown or misconfigured before selling 0.5 share."
-    },
-    {
       "priority": "low",
-      "ticker": "VOO",
-      "action": "DCA",
-      "reason": "Core DCA remains non-negotiable despite equity pullbacks to steadily progress toward the 70% core target.",
-      "specific_steps": "Execute regular monthly RM 500 VOO recurring purchase on schedule for January."
+      "ticker": "N/A",
+      "action": "HOLD",
+      "reason": "Gemini API unavailable (Gemini failed after all retries). Prices refreshed. No AI analysis today.",
+      "specific_steps": null
     }
   ],
-  "watchlist_notes": [
-    {
-      "ticker": "MRVL",
-      "note": "Up 75.19%; dynamic ladder trigger is $233.75 (base $275); mental stop at $120 protects principal if trend reverses."
-    },
-    {
-      "ticker": "GLW",
-      "note": "Down 46.41%; monitor fundamental thesis closely, avoid averaging down, but hold unless business model is broken."
-    },
-    {
-      "ticker": "IPO Pipeline",
-      "note": "RM 6,350 locked across 4 IPOs (BCG, IMPACT, IOIREIT, YES); adhere strictly to planned flip vs. hold rules upon listing."
-    }
-  ],
-  "written_summary": "Year-end macro headwinds and geopolitical friction in the Middle East are pressuring broad equities, but your overall portfolio remains in positive territory (+13.10%). Today's primary execution signal is on XBI, where the defensive multiplier lowered the ladder threshold to $131.75, making 1 share actionable for profit-taking at $151.95. Ignore broad daily noise on legacy losers like GLW and SMH, keep monthly VOO DCA intact, and monitor allotment results for your pending Bursa IPOs.",
-  "do_nothing_recommendation": false,
-  "disclaimer": "Not financial advice. Review before executing.",
+  "written_summary": "Gemini API was unavailable during this run. Price data IS current. Review positions manually using mental stops and sell ladders. Automated brief will retry next scheduled run.",
+  "do_nothing_recommendation": true,
+  "disclaimer": "Not financial advice. Automated analysis failed — prices only.",
+  "_meta": {
+    "model": "gemini-3.8-flash",
+    "prices_source": "finnhub + yahoo",
+    "cost": "free tier"
+  },
   "snapshot_data": {
-    "total_value_myr": 17594.61,
+    "total_value_myr": 17599.97,
     "total_cost_myr": 15557.21,
-    "total_pnl_myr": 2037.39,
-    "total_pnl_pct": 13.1,
+    "total_pnl_myr": 2042.75,
+    "total_pnl_pct": 13.13,
     "positions": [
       {
         "symbol": "GLD",
         "shares": 0.16,
         "avgCost": 392.063,
-        "currentPrice": 327.36,
+        "currentPrice": 326.88,
         "costNative": 62.73,
-        "valueNative": 52.38,
-        "pnlNative": -10.35,
-        "pnlPct": -16.5,
+        "valueNative": 52.3,
+        "pnlNative": -10.43,
+        "pnlPct": -16.63,
         "currency": "USD",
-        "dayChangePct": 1.592,
+        "dayChangePct": 1.4431,
         "priceSource": "finnhub"
       },
       {
         "symbol": "GLW",
         "shares": 1,
         "avgCost": 190.7,
-        "currentPrice": 102.19,
+        "currentPrice": 102.44,
         "costNative": 190.7,
-        "valueNative": 102.19,
-        "pnlNative": -88.51,
-        "pnlPct": -46.41,
+        "valueNative": 102.44,
+        "pnlNative": -88.26,
+        "pnlPct": -46.28,
         "currency": "USD",
-        "dayChangePct": -2.1543,
+        "dayChangePct": -1.915,
         "priceSource": "finnhub"
       },
       {
         "symbol": "HBM",
         "shares": 10,
         "avgCost": 24.47,
-        "currentPrice": 20.41,
+        "currentPrice": 20.44,
         "costNative": 244.7,
-        "valueNative": 204.1,
-        "pnlNative": -40.6,
-        "pnlPct": -16.59,
+        "valueNative": 204.4,
+        "pnlNative": -40.3,
+        "pnlPct": -16.47,
         "currency": "USD",
-        "dayChangePct": 12.8872,
+        "dayChangePct": 13.0531,
         "priceSource": "finnhub"
       },
       {
         "symbol": "MRVL",
         "shares": 4,
         "avgCost": 88.7,
-        "currentPrice": 155.39,
+        "currentPrice": 155.54,
         "costNative": 354.8,
-        "valueNative": 621.56,
-        "pnlNative": 266.76,
-        "pnlPct": 75.19,
+        "valueNative": 622.16,
+        "pnlNative": 267.36,
+        "pnlPct": 75.36,
         "currency": "USD",
-        "dayChangePct": -1.627,
+        "dayChangePct": -1.532,
         "priceSource": "finnhub"
       },
       {
         "symbol": "MSFT",
         "shares": 0.0276,
         "avgCost": 486.594,
-        "currentPrice": 457.25,
+        "currentPrice": 457.31,
         "costNative": 13.43,
         "valueNative": 12.62,
         "pnlNative": -0.81,
-        "pnlPct": -6.03,
+        "pnlPct": -6.02,
         "currency": "USD",
-        "dayChangePct": -1.0645,
+        "dayChangePct": -1.0516,
         "priceSource": "finnhub"
       },
       {
         "symbol": "NBIS",
         "shares": 1,
         "avgCost": 109.3,
-        "currentPrice": 86.36,
+        "currentPrice": 85.94,
         "costNative": 109.3,
-        "valueNative": 86.36,
-        "pnlNative": -22.94,
-        "pnlPct": -20.99,
+        "valueNative": 85.94,
+        "pnlNative": -23.36,
+        "pnlPct": -21.37,
         "currency": "USD",
-        "dayChangePct": -2.0862,
+        "dayChangePct": -2.5624,
         "priceSource": "finnhub"
       },
       {
         "symbol": "NVDA",
         "shares": 1.5,
         "avgCost": 157.767,
-        "currentPrice": 134.71,
+        "currentPrice": 134.85,
         "costNative": 236.65,
-        "valueNative": 202.06,
-        "pnlNative": -34.59,
-        "pnlPct": -14.61,
+        "valueNative": 202.27,
+        "pnlNative": -34.38,
+        "pnlPct": -14.53,
         "currency": "USD",
-        "dayChangePct": -1.4341,
+        "dayChangePct": -1.3317,
         "priceSource": "finnhub"
       },
       {
         "symbol": "SGOV",
         "shares": 2.44,
         "avgCost": 100.648,
-        "currentPrice": 100.4545,
+        "currentPrice": 100.46,
         "costNative": 245.58,
-        "valueNative": 245.11,
-        "pnlNative": -0.47,
+        "valueNative": 245.12,
+        "pnlNative": -0.46,
         "pnlPct": -0.19,
         "currency": "USD",
-        "dayChangePct": 0.0543,
+        "dayChangePct": 0.0598,
         "priceSource": "finnhub"
       },
       {
         "symbol": "SMH",
         "shares": 0.232,
         "avgCost": 565.517,
-        "currentPrice": 430.39,
+        "currentPrice": 431.04,
         "costNative": 131.2,
-        "valueNative": 99.85,
-        "pnlNative": -31.35,
-        "pnlPct": -23.89,
+        "valueNative": 100,
+        "pnlNative": -31.2,
+        "pnlPct": -23.78,
         "currency": "USD",
-        "dayChangePct": -1.5441,
+        "dayChangePct": -1.3954,
         "priceSource": "finnhub"
       },
       {
         "symbol": "TSM",
         "shares": 1,
         "avgCost": 277.56,
-        "currentPrice": 339.37,
+        "currentPrice": 339.09,
         "costNative": 277.56,
-        "valueNative": 339.37,
-        "pnlNative": 61.81,
-        "pnlPct": 22.27,
+        "valueNative": 339.09,
+        "pnlNative": 61.53,
+        "pnlPct": 22.17,
         "currency": "USD",
-        "dayChangePct": -0.5888,
+        "dayChangePct": -0.6708,
         "priceSource": "finnhub"
       },
       {
         "symbol": "VOO",
         "shares": 1.2178,
         "avgCost": 707.785,
-        "currentPrice": 664.72,
+        "currentPrice": 665.01,
         "costNative": 861.94,
-        "valueNative": 809.5,
-        "pnlNative": -52.44,
-        "pnlPct": -6.08,
+        "valueNative": 809.85,
+        "pnlNative": -52.09,
+        "pnlPct": -6.04,
         "currency": "USD",
-        "dayChangePct": -0.9152,
+        "dayChangePct": -0.872,
         "priceSource": "finnhub"
       },
       {
         "symbol": "XBI",
         "shares": 3,
         "avgCost": 90.25,
-        "currentPrice": 151.95,
+        "currentPrice": 152.01,
         "costNative": 270.75,
-        "valueNative": 455.85,
-        "pnlNative": 185.1,
-        "pnlPct": 68.37,
+        "valueNative": 456.03,
+        "pnlNative": 185.28,
+        "pnlPct": 68.43,
         "currency": "USD",
-        "dayChangePct": -0.4455,
+        "dayChangePct": -0.4062,
         "priceSource": "finnhub"
       },
       {
@@ -222,22 +198,22 @@
     "trigger_alerts": [
       {
         "symbol": "NBIS",
-        "currentPrice": 86.36,
+        "currentPrice": 85.94,
         "stopPrice": 170,
-        "distancePct": -49.2,
+        "distancePct": -49.4,
         "action": "Sell 0.5 share if hit",
         "hit": true
       },
       {
         "symbol": "XBI",
-        "currentPrice": 151.95,
+        "currentPrice": 152.01,
         "stopPrice": 135,
         "distancePct": 12.6,
         "action": "Sell 1 share if hit",
         "hit": false
       }
     ],
-    "news_count": 13,
+    "news_count": 14,
     "dynamic_ladders": {
       "MRVL": {
         "mode": "defensive",
@@ -251,16 +227,16 @@
             "base": 275,
             "adjusted": 233.75,
             "sellShares": 2,
-            "currentPrice": 155.39,
-            "distanceToAdjustedPct": 50.4,
+            "currentPrice": 155.54,
+            "distanceToAdjustedPct": 50.3,
             "hit": false
           },
           {
             "base": 290,
             "adjusted": 246.5,
             "sellShares": 2,
-            "currentPrice": 155.39,
-            "distanceToAdjustedPct": 58.6,
+            "currentPrice": 155.54,
+            "distanceToAdjustedPct": 58.5,
             "hit": false
           }
         ]
@@ -277,16 +253,16 @@
             "base": 240,
             "adjusted": 204,
             "sellShares": 0.5,
-            "currentPrice": 86.36,
-            "distanceToAdjustedPct": 136.2,
+            "currentPrice": 85.94,
+            "distanceToAdjustedPct": 137.4,
             "hit": false
           },
           {
             "base": 300,
             "adjusted": 255,
             "sellShares": 0.3,
-            "currentPrice": 86.36,
-            "distanceToAdjustedPct": 195.3,
+            "currentPrice": 85.94,
+            "distanceToAdjustedPct": 196.7,
             "hit": false
           }
         ]
@@ -303,7 +279,7 @@
             "base": 155,
             "adjusted": 131.75,
             "sellShares": 1,
-            "currentPrice": 151.95,
+            "currentPrice": 152.01,
             "distanceToAdjustedPct": -13.3,
             "hit": true
           }
@@ -312,10 +288,5 @@
     },
     "vix_level": null,
     "current_mode": "defensive"
-  },
-  "_meta": {
-    "model": "gemini-3.8-flash",
-    "prices_source": "finnhub + yahoo",
-    "cost": "free tier"
   }
 }
