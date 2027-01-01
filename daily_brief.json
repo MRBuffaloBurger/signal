@@ -1,46 +1,46 @@
 {
-  "generated_at": "2027-01-01T00:50:39.012Z",
-  "market_regime": "risk-off",
-  "regime_reasoning": "Rising Middle East escalation, oil spiking 7%, and hawkish Fed rate hike expectations drove US equities down for four consecutive sessions into year-end.",
+  "generated_at": "2027-01-01T01:50:48.182Z",
+  "market_regime": "cautious",
+  "regime_reasoning": "US equities closed 2026 down four consecutive sessions amid escalating US-Iran geopolitical tension and rising crude prices.",
   "portfolio_health": "mixed",
   "top_actions": [
     {
       "priority": "high",
       "ticker": "XBI",
       "action": "TRIM",
-      "reason": "Dynamic defensive overlay (0.85x multiplier) lowered Tranche 1 target from $155 to $131.75; current price ($152.01) exceeds trigger, locking in ~68% profit.",
-      "specific_steps": "Place limit sell order for 1 share of XBI at $152.00 on Moomoo."
-    },
-    {
-      "priority": "high",
-      "ticker": "VOO",
-      "action": "DCA",
-      "reason": "Non-negotiable monthly DCA of RM 500 is due to progress toward the 70% core target, which currently remains severely underweight.",
-      "specific_steps": "Convert RM 500 to USD and submit market/limit buy order for fractional VOO shares."
+      "reason": "Defensive dynamic ladder adjusted target down from $155.00 to $131.75 (0.85x multiplier), which is actively triggered at $152.01.",
+      "specific_steps": "Place limit sell order for 1 share of XBI at or above $152.00 in Moomoo (locks in ~68% gain; invalidated if market gaps significantly higher on biotech M&A news)."
     },
     {
       "priority": "medium",
+      "ticker": "VOO",
+      "action": "DCA",
+      "reason": "Monthly RM 500 core accumulation is scheduled and non-negotiable regardless of short-term headline risk.",
+      "specific_steps": "Convert RM 500 to USD and place fractional limit/market order for VOO (~0.16-0.17 shares; invalidated only if cash liquidity is completely absent)."
+    },
+    {
+      "priority": "low",
       "ticker": "NBIS",
-      "action": "HOLD",
-      "reason": "Down 21.37% at $85.94; the $170 alert appears to be an inverted upside stop rather than a loss stop, and selling now would crystallize an unnecessary loss without a confirmed broken thesis.",
-      "specific_steps": null
+      "action": "WATCH",
+      "reason": "The recorded $170 mental stop is anomalous given entry of $109.30 and current price of $85.94; do not sell at a loss without thesis validation.",
+      "specific_steps": "Audit stop-loss parameters in system; avoid market orders until actual thesis breakdown is confirmed."
     }
   ],
   "watchlist_notes": [
     {
       "ticker": "MRVL",
-      "note": "Mental stop active at $120; current price $155.54 offers a safe buffer ahead of next macro cycle."
+      "note": "Mental stop remains set at $120.00; current price $155.54 is well above, dynamic defensive ladder target is $233.75."
     },
     {
       "ticker": "GLW",
-      "note": "Down 46.28%; severe laggard requiring monitoring for fundamental thesis break before considering any tax-loss harvest."
+      "note": "Down 46.28% with zero stop triggered; hold position unless underlying fundamental thesis has structurally degraded."
     },
     {
-      "ticker": "IPOs (BCG, IMPACT, IOIREIT, YES)",
-      "note": "RM 6,350 (over 36% of portfolio value) locked in applications; prepare immediate limit exits on listing day for IMPACT and YES flippers."
+      "ticker": "IOIREIT",
+      "note": "RM 3,840 locked awaiting allotment; monitor Bursa announcements for allotment status."
     }
   ],
-  "written_summary": "Macro conditions entering 2027 are defensive with geopolitical risk and rising rates pressuring tech and high-beta assets. Execute the defensive ladder trim on XBI to secure gains and fulfill your automated VOO DCA. Ignore short-term noise on GLW and NBIS until explicit loss theses are evaluated, and ensure IPO flipping orders are staged ahead of listing dates.",
+  "written_summary": "Your dynamic risk engine has triggered a 1-share trim on XBI as the defensive overlay lowered the take-profit mark to $131.75 against the current $152.01 price. Execute your regular monthly VOO DCA to maintain the 70% core discipline despite broader market jitters heading into 2027. Disregard the anomalous NBIS stop trigger until you audit the price entry, and hold all existing loss positions where core theses remain intact.",
   "do_nothing_recommendation": false,
   "disclaimer": "Not financial advice. Review before executing.",
   "snapshot_data": {
@@ -237,7 +237,7 @@
         "hit": false
       }
     ],
-    "news_count": 12,
+    "news_count": 10,
     "dynamic_ladders": {
       "MRVL": {
         "mode": "defensive",
