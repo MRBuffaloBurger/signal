@@ -1,24 +1,41 @@
 {
-  "generated_at": "2027-01-01T21:46:09.846Z",
-  "market_regime": "unknown",
-  "portfolio_health": "see positions for details",
+  "generated_at": "2027-01-01T22:49:54.251Z",
+  "market_regime": "cautious",
+  "regime_reasoning": "Escalating geopolitical friction and macro defense mode require disciplined risk controls and honoring profit triggers.",
+  "portfolio_health": "mixed",
   "top_actions": [
     {
-      "priority": "low",
-      "ticker": "N/A",
-      "action": "HOLD",
-      "reason": "Gemini API unavailable (Unterminated string in JSON at position 622). Prices refreshed. No AI analysis today.",
-      "specific_steps": null
+      "priority": "high",
+      "ticker": "XBI",
+      "action": "TRIM",
+      "reason": "Dynamic defensive sell ladder trigger ($131.75 adjusted) is active at $152.01, locking in a +68% gain.",
+      "specific_steps": "Submit a limit sell order for 1 share of XBI at $152.00 on Moomoo."
+    },
+    {
+      "priority": "medium",
+      "ticker": "VOO",
+      "action": "DCA",
+      "reason": "Portfolio remains heavily skewed toward single-name equities versus your non-negotiable 70% core target.",
+      "specific_steps": "Allocate monthly RM 500 deposit into VOO via fractional limit order."
     }
   ],
-  "written_summary": "Gemini API was unavailable during this run. Price data IS current. Review positions manually using mental stops and sell ladders. Automated brief will retry next scheduled run.",
-  "do_nothing_recommendation": true,
-  "disclaimer": "Not financial advice. Automated analysis failed — prices only.",
-  "_meta": {
-    "model": "gemini-3.8-flash",
-    "prices_source": "finnhub + yahoo",
-    "cost": "free tier"
-  },
+  "watchlist_notes": [
+    {
+      "ticker": "MRVL",
+      "note": "Mental stop holds at $120 to protect principal; hold 4 shares with ladder targets well above current price."
+    },
+    {
+      "ticker": "NBIS",
+      "note": "Down 21.37%; sell rule at $170 appears invalid or stale given current price ($85.94)—do not sell at a loss without thesis break."
+    },
+    {
+      "ticker": "GLW",
+      "note": "Deep drawdown (-46.28%); monitor fundamentally, avoid adding until clear bottoming confirmation."
+    }
+  ],
+  "written_summary": "Your portfolio is carrying strong unhedged single-stock risk with core VOO substantially below the 70% migration target. XBI has cleanly triggered its defensive profit-taking tranche, providing an immediate opportunity to secure profits and recycle capital into your core index. Ignore short-term noise on green runners like HBM and focus on executing the XBI trim while maintaining stops on MRVL.",
+  "do_nothing_recommendation": false,
+  "disclaimer": "Not financial advice. Review before executing.",
   "snapshot_data": {
     "total_value_myr": 17599.97,
     "total_cost_myr": 15557.21,
@@ -213,7 +230,7 @@
         "hit": false
       }
     ],
-    "news_count": 4,
+    "news_count": 2,
     "dynamic_ladders": {
       "MRVL": {
         "mode": "defensive",
@@ -288,5 +305,10 @@
     },
     "vix_level": null,
     "current_mode": "defensive"
+  },
+  "_meta": {
+    "model": "gemini-3.8-flash",
+    "prices_source": "finnhub + yahoo",
+    "cost": "free tier"
   }
 }
