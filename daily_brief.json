@@ -1,24 +1,48 @@
 {
-  "generated_at": "2026-12-31T22:45:50.700Z",
-  "market_regime": "unknown",
-  "portfolio_health": "see positions for details",
+  "generated_at": "2027-01-01T00:50:39.012Z",
+  "market_regime": "risk-off",
+  "regime_reasoning": "Rising Middle East escalation, oil spiking 7%, and hawkish Fed rate hike expectations drove US equities down for four consecutive sessions into year-end.",
+  "portfolio_health": "mixed",
   "top_actions": [
     {
-      "priority": "low",
-      "ticker": "N/A",
+      "priority": "high",
+      "ticker": "XBI",
+      "action": "TRIM",
+      "reason": "Dynamic defensive overlay (0.85x multiplier) lowered Tranche 1 target from $155 to $131.75; current price ($152.01) exceeds trigger, locking in ~68% profit.",
+      "specific_steps": "Place limit sell order for 1 share of XBI at $152.00 on Moomoo."
+    },
+    {
+      "priority": "high",
+      "ticker": "VOO",
+      "action": "DCA",
+      "reason": "Non-negotiable monthly DCA of RM 500 is due to progress toward the 70% core target, which currently remains severely underweight.",
+      "specific_steps": "Convert RM 500 to USD and submit market/limit buy order for fractional VOO shares."
+    },
+    {
+      "priority": "medium",
+      "ticker": "NBIS",
       "action": "HOLD",
-      "reason": "Gemini API unavailable (Gemini failed after all retries). Prices refreshed. No AI analysis today.",
+      "reason": "Down 21.37% at $85.94; the $170 alert appears to be an inverted upside stop rather than a loss stop, and selling now would crystallize an unnecessary loss without a confirmed broken thesis.",
       "specific_steps": null
     }
   ],
-  "written_summary": "Gemini API was unavailable during this run. Price data IS current. Review positions manually using mental stops and sell ladders. Automated brief will retry next scheduled run.",
-  "do_nothing_recommendation": true,
-  "disclaimer": "Not financial advice. Automated analysis failed — prices only.",
-  "_meta": {
-    "model": "gemini-3.8-flash",
-    "prices_source": "finnhub + yahoo",
-    "cost": "free tier"
-  },
+  "watchlist_notes": [
+    {
+      "ticker": "MRVL",
+      "note": "Mental stop active at $120; current price $155.54 offers a safe buffer ahead of next macro cycle."
+    },
+    {
+      "ticker": "GLW",
+      "note": "Down 46.28%; severe laggard requiring monitoring for fundamental thesis break before considering any tax-loss harvest."
+    },
+    {
+      "ticker": "IPOs (BCG, IMPACT, IOIREIT, YES)",
+      "note": "RM 6,350 (over 36% of portfolio value) locked in applications; prepare immediate limit exits on listing day for IMPACT and YES flippers."
+    }
+  ],
+  "written_summary": "Macro conditions entering 2027 are defensive with geopolitical risk and rising rates pressuring tech and high-beta assets. Execute the defensive ladder trim on XBI to secure gains and fulfill your automated VOO DCA. Ignore short-term noise on GLW and NBIS until explicit loss theses are evaluated, and ensure IPO flipping orders are staged ahead of listing dates.",
+  "do_nothing_recommendation": false,
+  "disclaimer": "Not financial advice. Review before executing.",
   "snapshot_data": {
     "total_value_myr": 17599.97,
     "total_cost_myr": 15557.21,
@@ -213,7 +237,7 @@
         "hit": false
       }
     ],
-    "news_count": 15,
+    "news_count": 12,
     "dynamic_ladders": {
       "MRVL": {
         "mode": "defensive",
@@ -288,5 +312,10 @@
     },
     "vix_level": null,
     "current_mode": "defensive"
+  },
+  "_meta": {
+    "model": "gemini-3.8-flash",
+    "prices_source": "finnhub + yahoo",
+    "cost": "free tier"
   }
 }
